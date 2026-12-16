@@ -4,159 +4,235 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Carter Barlow, Information Systems student at BYU</title>
-<meta name="description" content="Carter Barlow is an Information Systems student at BYU and Professional Scrum Master I, looking for a product or project management internship in Utah. Graduating April 2028.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap">
+<meta name="description" content="Carter Barlow is an Information Systems student at BYU and Professional Scrum Master I, looking for a product or project management internship in Utah. Graduating December 2028.">
+<meta name="theme-color" content="#1c1e22">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+  @font-face {
+    font-family: "Archivo"; src: url("fonts/archivo.woff2") format("woff2");
+    font-weight: 100 900; font-stretch: 62% 125%; font-display: swap;
+  }
   :root {
-    --marigold: #f7b733;
-    --ink: #1c1f4c;
-    --text: #33365c;
-    --link: #2a39b8;
-    --rule: #d5d8ea;
-    --gutter: clamp(1.25rem, 5vw, 4rem);
+    --charcoal: #1c1e22;
+    --slate: #2d3138;
+    --deep-blue: #16335a;
+    --sky: #8fc4ff;
+    --text: #f1f4f8;
+    --gutter: clamp(1.25rem, 5vw, 5rem);
+    --window: 0 30px 60px -20px rgb(0 0 0 / .7);
   }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    background: #fff;
-    color: var(--text);
-    font-family: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
-    font-size: 1.125rem;
-    line-height: 1.55;
-  }
-  h1, h2, h3, p, dl, dd, ul { margin: 0; }
-  h1, h2, h3 { color: var(--ink); line-height: 1.1; text-wrap: balance; }
-  a { color: var(--link); text-underline-offset: 0.2em; }
-  a:hover { text-decoration-thickness: 3px; }
-  a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
-  .wrap { max-width: 68rem; margin: 0 auto; padding: 0 var(--gutter); }
+  html { scroll-behavior: smooth; color-scheme: dark; }
+  body { margin: 0; background: var(--charcoal); color: var(--text); font: 400 1.125rem/1.55 "Archivo", "Segoe UI", system-ui, sans-serif; }
+  h1, h2, h3, p, dl, dd, ul, ol, figure { margin: 0; }
+  ul, ol { list-style: none; padding: 0; }
+  img { display: block; max-width: 100%; height: auto; }
+  h1, h2 { font-stretch: 125%; font-weight: 850; letter-spacing: -0.025em; line-height: 1; text-wrap: balance; }
+  a { color: inherit; text-underline-offset: 0.22em; text-decoration-thickness: 2px; }
+  a:hover { text-decoration-thickness: 4px; }
+  a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; border-radius: 2px; }
+  .skip { position: absolute; left: -999px; top: 0; z-index: 5; padding: .75rem 1rem; background: var(--sky); color: var(--charcoal); }
+  .skip:focus { left: 0; }
 
-  .skip { position: absolute; left: -999px; top: 0; padding: 0.75rem 1rem; background: var(--ink); color: #fff; }
-  .skip:focus { left: 0; z-index: 1; }
+  .button { display: inline-block; padding: .8rem 1.4rem; border-radius: 999px; background: var(--sky); color: var(--charcoal); font-weight: 650; text-decoration: none; overflow-wrap: anywhere; }
+  .button:focus-visible { outline-color: var(--text); border-radius: 999px; }
+  .button:hover { text-decoration: underline; text-decoration-thickness: 2px; }
 
-  /* Top of page: name, role, graduation date, contact */
-  .hero { background: var(--marigold); color: var(--ink); padding: clamp(2rem, 7vw, 5rem) 0 clamp(2rem, 5vw, 3.5rem); }
-  .hero h1 { font-size: clamp(2.9rem, 13vw, 9rem); font-weight: 800; line-height: 0.88; letter-spacing: -0.015em; margin-left: -0.04em; }
-  .hero .role { margin-top: clamp(1.25rem, 3vw, 2.25rem); max-width: 34ch; font-size: clamp(1.25rem, 2.6vw, 1.75rem); font-weight: 600; line-height: 1.3; }
-  .hero .grad { margin-top: 0.6rem; }
-  .contact { list-style: none; padding: 0; margin-top: 1.5rem; display: flex; flex-wrap: wrap; gap: 0.4rem 1.75rem; font-weight: 600; }
+  /* Top of page */
+  .hero { background: var(--charcoal); padding: clamp(1.75rem, 4vw, 3rem) var(--gutter) 0; overflow: hidden; }
+  .hero h1 { font-size: min(17.5vw, 5.5rem); font-weight: 900; line-height: .9; letter-spacing: -0.045em; margin-left: -.05em; color: var(--sky); }
+  .intro { display: grid; gap: 1.5rem 3rem; margin-top: clamp(1.25rem, 2.6vw, 2.25rem); }
+  .intro .role { font-size: clamp(1.25rem, 2vw, 1.7rem); font-weight: 650; line-height: 1.25; max-width: 30ch; }
+  .intro .grad { margin-top: .5rem; }
+  .contact { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; font-weight: 650; }
   .contact li { max-width: 100%; }
-  .contact a { color: var(--ink); display: inline-block; padding: 0.3rem 0; overflow-wrap: anywhere; }
+  .contact a:not(.button) { display: inline-block; padding: .5rem 0; }
 
-  section { padding: clamp(2.5rem, 6vw, 4.5rem) 0 0; }
-  section:last-of-type { padding-bottom: clamp(2.5rem, 6vw, 4.5rem); }
-  h2 { font-size: clamp(1.9rem, 4vw, 2.6rem); font-weight: 800; letter-spacing: -0.02em; }
+  .windows { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(.6rem, 2vw, 2rem); margin-top: clamp(2rem, 4vw, 3.25rem); height: 17vw; }
+  .windows a { display: block; border-radius: clamp(6px, .9vw, 14px) clamp(6px, .9vw, 14px) 0 0; overflow: hidden; align-self: start; box-shadow: var(--window); transition: translate .25s ease-out; }
+  .windows a:hover, .windows a:focus-visible { translate: 0 -.75rem; }
+  .windows li:nth-child(1) { margin-top: 0; }
+  .windows li:nth-child(2) { margin-top: 2.2vw; }
+  .windows li:nth-child(3) { margin-top: 4.4vw; }
+  .windows li { animation: rise .9s cubic-bezier(.2, .8, .2, 1) backwards; }
+  .windows li:nth-child(2) { animation-delay: .1s; }
+  .windows li:nth-child(3) { animation-delay: .2s; }
+  @keyframes rise { from { transform: translateY(60%); } }
 
-  .project { display: grid; gap: 1rem 3rem; padding: 2rem 0; border-bottom: 1px solid var(--rule); }
-  .project h3 { font-size: 1.5rem; font-weight: 600; }
-  .project .links { list-style: none; padding: 0; margin-top: 0.6rem; display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
-  .project .links a { display: inline-block; padding: 0.2rem 0; }
-  .project .what { max-width: 62ch; color: var(--ink); }
-  .project dl { margin-top: 1rem; display: grid; gap: 0.6rem; max-width: 62ch; }
-  .project dt { font-weight: 600; color: var(--ink); }
-  .about p { max-width: 64ch; margin-top: 1rem; }
+  /* Projects */
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .project { overflow: hidden; padding: clamp(3rem, 7vw, 7rem) var(--gutter); display: grid; gap: 2.5rem clamp(2.5rem, 5vw, 5rem); align-items: center; scroll-margin-top: 0; }
+  .solomon, .country { background: var(--slate); }
+  .dwellr { background: var(--deep-blue); }
+  .project h3 { font-size: clamp(2rem, 4vw, 3.4rem); font-stretch: 125%; font-weight: 850; letter-spacing: -0.025em; line-height: 1; text-wrap: balance; }
+  .project .what { margin-top: 1.1rem; font-size: clamp(1.15rem, 1.5vw, 1.35rem); line-height: 1.45; max-width: 46ch; }
+  .project dl { margin-top: 1.5rem; display: grid; gap: .9rem; max-width: 54ch; }
+  .project dt { font-weight: 700; color: var(--sky); }
+  .links { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin-top: 1.75rem; align-items: center; font-weight: 650; }
+  .links a:not(.button) { display: inline-block; padding: .5rem 0; }
+  .shot { position: relative; }
+  .shot > img { width: 100%; border-radius: 12px; box-shadow: var(--window); }
+  .shot .phone { position: absolute; width: 25%; right: -3%; bottom: -9%; border-radius: clamp(10px, 1.5vw, 22px); border: clamp(3px, .5vw, 7px) solid #0c0d10; }
+  .shot figcaption { margin-top: 1rem; font-size: 1rem; }
 
-  footer { border-top: 1px solid var(--rule); padding: 1.5rem 0 2.5rem; }
+  /* Timeline */
+  .path { padding: clamp(3rem, 7vw, 6.5rem) var(--gutter) 0; }
+  .path h2, .about h2 { font-size: clamp(2rem, 4vw, 3.4rem); }
+  .path ol { margin-top: clamp(1.75rem, 3vw, 2.75rem); display: grid; }
+  .path li { position: relative; padding: 0 0 1.75rem 2rem; border-left: 4px solid #4a6c96; }
+  .path li::before { content: ""; position: absolute; left: -13px; top: .2rem; width: 22px; height: 22px; border-radius: 50%; background: var(--sky); border: 4px solid var(--charcoal); }
+  .path li:last-child { border-left-color: transparent; padding-bottom: 0; }
+  .path li:last-child::before { background: var(--charcoal); border-color: var(--sky); }
+  .path .when { font-weight: 700; }
 
-  @media (min-width: 48rem) {
-    .project { grid-template-columns: 17rem 1fr; }
-    .project dl > div { display: grid; grid-template-columns: 6rem 1fr; }
+  .about { padding: clamp(3rem, 7vw, 6.5rem) var(--gutter); display: grid; gap: 2rem clamp(2.5rem, 5vw, 5rem); }
+  .about .text p { max-width: 60ch; }
+  .about .text p + p { margin-top: 1rem; }
+  .about .text p:first-of-type { font-size: clamp(1.25rem, 1.8vw, 1.55rem); line-height: 1.4; max-width: 44ch; }
+  .about h2 { margin-bottom: 1.5rem; }
+  .skills dt { font-weight: 700; color: var(--sky); }
+  .skills dd + dt { margin-top: 1rem; }
+
+  footer { background: var(--deep-blue); padding: clamp(2.5rem, 6vw, 5rem) var(--gutter); }
+  footer p { font-size: clamp(1.75rem, 4.2vw, 3.5rem); font-stretch: 125%; font-weight: 850; letter-spacing: -0.025em; line-height: 1.05; max-width: 20ch; color: var(--sky); }
+  footer .contact { margin-top: 1.75rem; }
+
+  @media (min-width: 40rem) { .hero h1 { font-size: min(10.2vw, 12.5rem); white-space: nowrap; } }
+  @media (max-width: 55.99rem) { .shot:has(.phone) figcaption { padding-right: 28%; } }
+  @media (min-width: 56rem) {
+    .intro { grid-template-columns: 1fr auto; align-items: end; }
+    .project { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+    .project .shot { margin-right: calc(var(--gutter) * -1 - 3vw); }
+    .project.dwellr { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+    .dwellr .shot { order: -1; margin-right: 0; margin-left: calc(var(--gutter) * -1 - 3vw); }
+    .dwellr .shot figcaption { padding-left: calc(var(--gutter) + 3vw); }
+    .path ol { grid-template-columns: repeat(5, 1fr); }
+    .path li, .path li:last-child { border-left: 0; border-top: 4px solid #4a6c96; padding: 1.6rem 1.5rem 0 0; }
+    .path li:last-child { border-top-style: dashed; padding-right: 0; }
+    .path li::before { left: 0; top: -13px; }
+    .about { grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); align-items: end; }
   }
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .windows li { animation: none; }
+    .windows a { transition: none; }
+  }
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="hero">
-  <div class="wrap">
-    <h1>Carter Barlow</h1>
-    <p class="role">Information Systems student looking for a product or project management internship</p>
-    <p class="grad">Brigham Young University, graduating April 2028</p>
+  <h1>Carter Barlow</h1>
+  <div class="intro">
+    <div>
+      <p class="role">Information Systems student looking for a product or project management internship</p>
+      <p class="grad">Brigham Young University, graduating December 2028</p>
+    </div>
     <ul class="contact">
-      <li><a href="mailto:CarterTBarlow@gmail.com">CarterTBarlow@gmail.com</a></li>
+      <li><a class="button" href="mailto:CarterTBarlow@gmail.com">CarterTBarlow@gmail.com</a></li>
       <li><a href="https://www.linkedin.com/in/carterbarlow32">LinkedIn</a></li>
       <li><a href="https://github.com/CBarlow32">GitHub</a></li>
     </ul>
   </div>
+  <ul class="windows">
+    <li><a href="#solomon-rise"><img src="images/solomon-rise.webp" width="1373" height="858" alt="See the Solomon Rise &amp; Care project"></a></li>
+    <li><a href="#dwellr"><img src="images/dwellr.webp" width="1600" height="1000" alt="See the Dwellr project"></a></li>
+    <li><a href="#country-catalog"><img src="images/country-catalog.webp" width="1600" height="1000" alt="See the Country Catalog project"></a></li>
+  </ul>
 </header>
 
 <main id="main">
   <section aria-labelledby="projects">
-    <div class="wrap">
-      <h2 id="projects">Projects</h2>
+    <h2 id="projects" class="sr">Projects</h2>
 
-      <article class="project">
-        <div>
-          <h3>Solomon Rise &amp; Care</h3>
-          <ul class="links">
-            <li><a href="https://solomonrise.2-08.is404.net">Visit the Solomon Rise site</a></li>
-            <li><a href="https://github.com/CBarlow32/SRCA">Solomon Rise code</a></li>
-          </ul>
-        </div>
-        <div>
-          <p class="what">A website, staff admin area, and offline field app for an organization working in the Solomon Islands. Built with a team.</p>
-          <dl>
-            <div><dt>My part</dt><dd>I built the public website, including the accountability page, a downloadable annual impact report, and a currency converter for donors.</dd></div>
-            <div><dt>Outcome</dt><dd>The site is live, and its public results are calculated from approved field reports instead of typed in by hand.</dd></div>
-            <div><dt>Built with</dt><dd>Node.js, Express, EJS, PostgreSQL, AWS</dd></div>
-          </dl>
-        </div>
-      </article>
+    <article class="project solomon" id="solomon-rise">
+      <div>
+        <h3>Solomon Rise &amp; Care</h3>
+        <p class="what">A website, staff admin area, and offline field app designed for a nonprofit in the Solomon Islands. Built with a team for BYU’s INTEX project.</p>
+        <dl>
+          <div><dt>My part</dt><dd>I built the public website, including the accountability page, a downloadable annual impact report, and a currency converter for donors.</dd></div>
+          <div><dt>Outcome</dt><dd>A live demo on AWS. Every total on the site is calculated from approved field reports instead of typed in by hand. The figures shown are sample data.</dd></div>
+          <div><dt>Built with</dt><dd>Node.js, Express, EJS, PostgreSQL, AWS</dd></div>
+        </dl>
+        <ul class="links">
+          <li><a class="button" href="https://solomonrise.2-08.is404.net">Visit the Solomon Rise site</a></li>
+          <li><a href="https://github.com/CBarlow32/SRCA">Solomon Rise code</a></li>
+        </ul>
+      </div>
+      <figure class="shot"><img src="images/solomon-rise.webp" width="1373" height="858" loading="lazy" alt="Solomon Rise &amp; Care home page with the headline “School fees, clean water, and a first real job” over a photo of a lagoon"></figure>
+    </article>
 
-      <article class="project">
-        <div>
-          <h3>Dwellr</h3>
-          <ul class="links">
-            <li><a href="https://ehess29.github.io/Dwellr/">Try Dwellr</a></li>
-            <li><a href="https://github.com/ehess29/Dwellr">Dwellr code</a></li>
-          </ul>
-        </div>
-        <div>
-          <p class="what">Roommate matching for BYU students. Students compare living habits, match when both say yes, and then message each other. Built with a team.</p>
-          <dl>
-            <div><dt>My part</dt><dd>I added the AI compatibility read that two students see when they match, plus account pausing, password reset, and the admin records page.</dd></div>
-            <div><dt>Outcome</dt><dd>I shipped seven features to the live site in under three weeks.</dd></div>
-            <div><dt>Built with</dt><dd>HTML, CSS, JavaScript, Supabase, Claude API</dd></div>
-          </dl>
-        </div>
-      </article>
+    <article class="project dwellr" id="dwellr">
+      <div>
+        <h3>Dwellr</h3>
+        <p class="what">Roommate matching for BYU students. Students compare living habits, match when both say yes, and then message each other. Built with a team.</p>
+        <dl>
+          <div><dt>My part</dt><dd>I added the AI compatibility read that two students see when they match, plus account pausing, password reset, and the admin records page.</dd></div>
+          <div><dt>Outcome</dt><dd>I shipped seven features to the live site in under three weeks.</dd></div>
+          <div><dt>Built with</dt><dd>HTML, CSS, JavaScript, Supabase, Claude API</dd></div>
+        </dl>
+        <ul class="links">
+          <li><a class="button" href="https://ehess29.github.io/Dwellr/">Try Dwellr</a></li>
+          <li><a href="https://github.com/ehess29/Dwellr">Dwellr code</a></li>
+        </ul>
+      </div>
+      <figure class="shot">
+        <img src="images/dwellr.webp" width="1600" height="1000" loading="lazy" alt="Dwellr chat showing a compatibility read rated “Strong match,” with reasons, a topic to talk about, and conversation starters">
+        <img class="phone" src="images/dwellr-phone.webp" width="640" height="1313" loading="lazy" alt="The same Dwellr chat on a phone">
+        <figcaption>The compatibility read, shown with made-up students.</figcaption>
+      </figure>
+    </article>
 
-      <article class="project">
-        <div>
-          <h3>Country Catalog</h3>
-          <ul class="links">
-            <li><a href="https://github.com/CBarlow32/Country-Catalog">Country Catalog code</a></li>
-          </ul>
-        </div>
-        <div>
-          <p class="what">A web app for tracking countries: log in, add, edit, or delete entries, and open a map of any country on the list.</p>
-          <dl>
-            <div><dt>My part</dt><dd>Solo project, from the database to the pages.</dd></div>
-            <div><dt>Outcome</dt><dd>A complete app with login and form validation, deployed to AWS with a hosted database.</dd></div>
-            <div><dt>Built with</dt><dd>Node.js, Express, EJS, PostgreSQL, AWS</dd></div>
-          </dl>
-        </div>
-      </article>
-    </div>
+    <article class="project country" id="country-catalog">
+      <div>
+        <h3>Country Catalog</h3>
+        <p class="what">A web app for tracking countries: log in, add, edit, or delete entries, and open a map of any country on the list.</p>
+        <dl>
+          <div><dt>My part</dt><dd>Solo project, from the database to the pages.</dd></div>
+          <div><dt>Outcome</dt><dd>A complete app with login and form validation, deployed to AWS with a hosted database.</dd></div>
+          <div><dt>Built with</dt><dd>Node.js, Express, EJS, PostgreSQL, AWS</dd></div>
+        </dl>
+        <ul class="links">
+          <li><a class="button" href="https://github.com/CBarlow32/Country-Catalog">Country Catalog code</a></li>
+        </ul>
+      </div>
+      <figure class="shot"><img src="images/country-catalog.webp" width="1600" height="1000" loading="lazy" alt="Country Catalog sign-in page with an illustrated globe and travel pins"></figure>
+    </article>
+  </section>
+
+  <section class="path" aria-labelledby="path">
+    <h2 id="path">How I got here</h2>
+    <ol>
+      <li><p class="when">Jan 2023 to Jan 2025</p><p>Volunteered in New Zealand, leading 25+ people through 10+ service projects</p></li>
+      <li><p class="when">April 2025</p><p>Joined The Home Depot, where I’ve corrected thousands of inventory errors</p></li>
+      <li><p class="when">May 2025</p><p>Started Information Systems at BYU with a product management emphasis</p></li>
+      <li><p class="when">October 2026</p><p>Earned Professional Scrum Master I from Scrum.org</p></li>
+      <li><p class="when">December 2028</p><p>Graduate from BYU</p></li>
+    </ol>
   </section>
 
   <section class="about" aria-labelledby="about">
-    <div class="wrap">
+    <div class="text">
       <h2 id="about">About</h2>
-      <p>I like organizing people and projects from plan to delivery. I study Information Systems at BYU’s Marriott School of Business with a product management emphasis, and I’m a certified Professional Scrum Master I.</p>
-      <p>Before BYU I spent two years volunteering in New Zealand, where I led more than 25 volunteers through more than 10 service projects. I work with Python, SQL, Excel, Tableau, and Git. Outside of class I ski, camp, and play basketball.</p>
+      <p>I like organizing people and projects from plan to delivery.</p>
+      <p>I’m a member of the Association for Information Systems, and I lead weekly activities for a 100-member church group. Outside of class I ski, camp, and play basketball.</p>
     </div>
+    <dl class="skills">
+      <dt>Data</dt><dd>SQL, Excel, Tableau</dd>
+      <dt>Development</dt><dd>Python, HTML, CSS, Git</dd>
+      <dt>AI</dt><dd>Machine learning, Claude, ChatGPT</dd>
+    </dl>
   </section>
 </main>
 
 <footer>
-  <div class="wrap">
-    <p>Want to talk about an internship? <a href="mailto:CarterTBarlow@gmail.com">Email me</a>.</p>
-  </div>
+  <p>Have an internship in Utah? Let’s talk.</p>
+  <ul class="contact">
+    <li><a class="button" href="mailto:CarterTBarlow@gmail.com">Email Carter</a></li>
+    <li><a href="https://www.linkedin.com/in/carterbarlow32">LinkedIn</a></li>
+    <li><a href="https://github.com/CBarlow32">GitHub</a></li>
+  </ul>
 </footer>
 </body>
 </html>
