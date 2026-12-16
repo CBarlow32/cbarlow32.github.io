@@ -43,6 +43,7 @@
   .hero { background: var(--charcoal); padding: clamp(1.75rem, 4vw, 3rem) var(--gutter) 0; overflow: hidden; }
   .hero h1 { font-size: min(17.5vw, 5.5rem); font-weight: 900; line-height: .9; letter-spacing: -0.045em; margin-left: -.05em; color: var(--sky); }
   .intro { display: grid; gap: 1.5rem 3rem; margin-top: clamp(1.25rem, 2.6vw, 2.25rem); }
+  .portrait { width: 7rem; border-radius: 14px; }
   .intro .role { font-size: clamp(1.25rem, 2vw, 1.7rem); font-weight: 650; line-height: 1.25; max-width: 30ch; }
   .intro .grad { margin-top: .5rem; }
   .contact { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; font-weight: 650; }
@@ -139,9 +140,18 @@
   footer .contact { margin-top: 1.75rem; }
 
   @media (min-width: 40rem) { .hero h1 { font-size: min(10.2vw, 12.5rem); white-space: nowrap; } }
+  @media (min-width: 22rem) and (max-width: 79.99rem) {
+    .intro { grid-template-columns: auto 1fr; column-gap: 1.25rem; align-items: center; }
+    .intro .contact { grid-column: 1 / -1; }
+  }
+  @media (max-width: 39.99rem) { .intro .role { font-size: 1.15rem; } }
+  @media (min-width: 40rem) { .portrait { width: 10rem; } }
+  @media (min-width: 80rem) {
+    .intro { grid-template-columns: auto 1fr auto; align-items: end; column-gap: 2.25rem; }
+    .portrait { width: clamp(11rem, 14vw, 15rem); }
+  }
   @media (max-width: 55.99rem) { .shot:has(.phone) figcaption { padding-right: 28%; } }
   @media (min-width: 56rem) {
-    .intro { grid-template-columns: 1fr auto; align-items: end; }
     .project { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
     .project .shot { margin-right: calc(var(--gutter) * -1 - 3vw); }
     .project.dwellr { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
@@ -169,6 +179,7 @@
 <header class="hero">
   <h1>Carter Barlow</h1>
   <div class="intro">
+    <img class="portrait" src="images/carter-barlow.webp" width="640" height="800" alt="Carter Barlow, smiling, in a navy suit and black tie">
     <div>
       <p class="role">Information Systems student looking for a product or project management internship</p>
       <p class="grad">Brigham Young University, graduating December 2028</p>
