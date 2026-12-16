@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>document.documentElement.classList.add("enhanced")</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Carter Barlow, Information Systems student at BYU</title>
 <meta name="description" content="Carter Barlow is an Information Systems student at BYU and Professional Scrum Master I, looking for a product or project management internship in Utah. Graduating December 2028.">
@@ -75,15 +76,55 @@
   .shot .phone { position: absolute; width: 25%; right: -3%; bottom: -9%; border-radius: clamp(10px, 1.5vw, 22px); border: clamp(3px, .5vw, 7px) solid #0c0d10; }
   .shot figcaption { margin-top: 1rem; font-size: 1rem; }
 
+  /* Dwellr demo */
+  html:not(.enhanced) .js { display: none; }
+  .copy { padding: .5rem 0; border: 0; background: none; color: inherit; font: inherit; font-weight: 650; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .22em; cursor: pointer; }
+  .copy:hover { text-decoration-thickness: 4px; }
+  .copy:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; border-radius: 2px; }
+  .demo { scroll-margin-top: 3rem; background: var(--deep-blue); padding: 0 var(--gutter) clamp(3rem, 7vw, 7rem); }
+  .demo-head h3 { font-size: clamp(1.6rem, 2.8vw, 2.4rem); font-stretch: 125%; font-weight: 850; letter-spacing: -0.025em; line-height: 1.05; }
+  .demo-head p { margin-top: .75rem; max-width: 56ch; }
+  .demo-grid { display: grid; gap: 2rem clamp(2rem, 5vw, 5rem); margin-top: 2rem; align-items: start; }
+  .demo form { display: grid; gap: 1.5rem; }
+  .demo fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+  .demo legend { padding: 0; font-weight: 700; margin-bottom: .6rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .chips label { position: relative; cursor: pointer; }
+  .chips input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+  .chips span { display: block; min-width: 2.9rem; padding: .55rem 1.1rem; border: 2px solid #6d90bd; border-radius: 999px; text-align: center; transition: background .15s, color .15s; }
+  .chips input:hover + span { border-color: var(--sky); }
+  .chips input:checked + span { background: var(--sky); border-color: var(--sky); color: var(--charcoal); font-weight: 650; }
+  .chips input:focus-visible + span { outline: 3px solid var(--text); outline-offset: 3px; }
+  .read { background: #f9f9ed; color: #20253f; border-radius: 20px; padding: clamp(1.25rem, 2.5vw, 2rem); box-shadow: var(--window); }
+  .read-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem 1rem; }
+  .read-name { font-size: 1.35rem; font-weight: 750; }
+  .tier { padding: .3rem .9rem; border-radius: 999px; font-weight: 700; background: #dbf4a7; }
+  .tier[data-tier="Good match"] { background: #cfd4f3; }
+  .tier[data-tier="Worth a conversation"] { background: #f5dfb0; }
+  .mate { margin-top: .4rem; color: #4a506a; }
+  .read h4 { margin: 1.25rem 0 .4rem; font-size: 1.125rem; line-height: 1.3; }
+  .read ul { list-style: disc; padding-left: 1.2rem; }
+  .read li + li { margin-top: .35rem; }
+  .starter { border: 1.5px solid #a0a7c4; border-radius: 12px; padding: .7rem 1rem; background: #fff; }
+  .demo-note { margin-top: 1.5rem; max-width: 70ch; font-size: 1rem; }
+
   /* Timeline */
   .path { padding: clamp(3rem, 7vw, 6.5rem) var(--gutter) 0; }
   .path h2, .about h2 { font-size: clamp(2rem, 4vw, 3.4rem); }
-  .path ol { margin-top: clamp(1.75rem, 3vw, 2.75rem); display: grid; }
-  .path li { position: relative; padding: 0 0 1.75rem 2rem; border-left: 4px solid #4a6c96; }
-  .path li::before { content: ""; position: absolute; left: -13px; top: .2rem; width: 22px; height: 22px; border-radius: 50%; background: var(--sky); border: 4px solid var(--charcoal); }
-  .path li:last-child { border-left-color: transparent; padding-bottom: 0; }
-  .path li:last-child::before { background: var(--charcoal); border-color: var(--sky); }
-  .path .when { font-weight: 700; }
+  .stops { margin-top: clamp(1.75rem, 3vw, 2.75rem); display: grid; }
+  .stops li { position: relative; padding: 0 0 1.75rem 2rem; border-left: 4px solid #4a6c96; }
+  .stops li:last-child { border-left-color: transparent; padding-bottom: 0; }
+  .stop { font: inherit; letter-spacing: 0; line-height: 1.4; }
+  .stop button { display: block; width: 100%; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+  .stop button::before { content: ""; position: absolute; left: -13px; top: .1rem; width: 22px; height: 22px; border-radius: 50%; background: var(--charcoal); border: 4px solid var(--sky); transition: background .2s; }
+  .stop button[aria-expanded="true"]::before { background: var(--sky); }
+  .stop button:focus-visible { outline: 3px solid var(--sky); outline-offset: 6px; border-radius: 2px; }
+  .stop .when { display: block; }
+  .stop .name { font-weight: 700; font-size: 1.25rem; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .22em; text-decoration-color: #4a6c96; }
+  .stop button:hover .name, .stop button[aria-expanded="true"] .name { text-decoration-color: var(--sky); }
+  .stop button[aria-expanded="true"] .name { color: var(--sky); }
+  .story { margin-top: .75rem; max-width: 62ch; }
+  .enhanced .story:not(.open) { display: none; }
 
   .about { padding: clamp(3rem, 7vw, 6.5rem) var(--gutter); display: grid; gap: 2rem clamp(2.5rem, 5vw, 5rem); }
   .about .text p { max-width: 60ch; }
@@ -106,10 +147,13 @@
     .project.dwellr { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
     .dwellr .shot { order: -1; margin-right: 0; margin-left: calc(var(--gutter) * -1 - 3vw); }
     .dwellr .shot figcaption { padding-left: calc(var(--gutter) + 3vw); }
-    .path ol { grid-template-columns: repeat(5, 1fr); }
-    .path li, .path li:last-child { border-left: 0; border-top: 4px solid #4a6c96; padding: 1.6rem 1.5rem 0 0; }
-    .path li:last-child { border-top-style: dashed; padding-right: 0; }
-    .path li::before { left: 0; top: -13px; }
+    .enhanced .stops { grid-template-columns: repeat(5, 1fr); grid-template-rows: auto auto; }
+    .enhanced .stops li { display: contents; }
+    .enhanced .stop { position: relative; grid-row: 1; border-top: 4px solid #4a6c96; padding: 1.6rem 1.5rem 0 0; }
+    .enhanced .stops li:last-child .stop { border-top-style: dashed; padding-right: 0; }
+    .enhanced .stop button::before { left: 0; top: -13px; }
+    .enhanced .story { grid-row: 2; grid-column: 1 / -1; margin-top: 2.25rem; min-height: 8.5rem; font-size: clamp(1.15rem, 1.5vw, 1.35rem); line-height: 1.5; max-width: 58ch; }
+    .demo-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
     .about { grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); align-items: end; }
   }
   @media (prefers-reduced-motion: reduce) {
@@ -131,6 +175,7 @@
     </div>
     <ul class="contact">
       <li><a class="button" href="mailto:CarterTBarlow@gmail.com">CarterTBarlow@gmail.com</a></li>
+      <li class="js"><button type="button" class="copy" data-copy>Copy email</button></li>
       <li><a href="https://www.linkedin.com/in/carterbarlow32">LinkedIn</a></li>
       <li><a href="https://github.com/CBarlow32">GitHub</a></li>
     </ul>
@@ -175,6 +220,7 @@
         <ul class="links">
           <li><a class="button" href="https://ehess29.github.io/Dwellr/">Try Dwellr</a></li>
           <li><a href="https://github.com/ehess29/Dwellr">Dwellr code</a></li>
+          <li class="js"><a href="#dwellr-demo">Try the demo here</a></li>
         </ul>
       </div>
       <figure class="shot">
@@ -183,6 +229,50 @@
         <figcaption>The compatibility read, shown with made-up students.</figcaption>
       </figure>
     </article>
+
+    <section class="demo js" id="dwellr-demo" aria-labelledby="demo-title">
+      <div class="demo-head">
+        <h3 id="demo-title">Would you two get along?</h3>
+        <p>Answer as yourself and see a sample compatibility read. Nothing you pick is saved or sent.</p>
+      </div>
+      <div class="demo-grid">
+        <form id="demo-form">
+          <fieldset><legend>Your possible roommate</legend><div class="chips">
+            <label><input type="radio" name="mate" value="Ben" checked><span>Ben</span></label>
+            <label><input type="radio" name="mate" value="Theo"><span>Theo</span></label>
+          </div></fieldset>
+          <fieldset><legend>How clean do you keep shared spaces? 1 is relaxed, 5 is spotless.</legend><div class="chips">
+            <label><input type="radio" name="clean" value="1"><span>1</span></label>
+            <label><input type="radio" name="clean" value="2"><span>2</span></label>
+            <label><input type="radio" name="clean" value="3" checked><span>3</span></label>
+            <label><input type="radio" name="clean" value="4"><span>4</span></label>
+            <label><input type="radio" name="clean" value="5"><span>5</span></label>
+          </div></fieldset>
+          <fieldset><legend>Your sleep schedule</legend><div class="chips">
+            <label><input type="radio" name="sleep" value="Early bird"><span>Early bird</span></label>
+            <label><input type="radio" name="sleep" value="Varies"><span>Varies</span></label>
+            <label><input type="radio" name="sleep" value="Night owl" checked><span>Night owl</span></label>
+          </div></fieldset>
+          <fieldset><legend>How often do you have guests over?</legend><div class="chips">
+            <label><input type="radio" name="guests" value="Rarely"><span>Rarely</span></label>
+            <label><input type="radio" name="guests" value="Sometimes" checked><span>Sometimes</span></label>
+            <label><input type="radio" name="guests" value="Often"><span>Often</span></label>
+          </div></fieldset>
+          <fieldset><legend>What do you want from a roommate?</legend><div class="chips">
+            <label><input type="radio" name="friend" value="Be friends" checked><span>Be friends</span></label>
+            <label><input type="radio" name="friend" value="Live independently"><span>Live independently</span></label>
+          </div></fieldset>
+        </form>
+        <div class="read" id="read">
+          <div class="read-top"><p class="read-name" id="read-name"></p><p class="tier" id="read-tier" aria-live="polite"></p></div>
+          <p class="mate" id="read-mate"></p>
+          <h4>Why this could work</h4><ul id="read-why"></ul>
+          <div id="read-talk-box"><h4>Worth talking about</h4><ul id="read-talk"></ul></div>
+          <h4>Conversation starter</h4><p class="starter" id="read-starter"></p>
+        </div>
+      </div>
+      <p class="demo-note">Ben and Theo are made up, and this demo follows simple rules. In the real app, Claude compares both students’ full profiles.</p>
+    </section>
 
     <article class="project country" id="country-catalog">
       <div>
@@ -203,12 +293,27 @@
 
   <section class="path" aria-labelledby="path">
     <h2 id="path">How I got here</h2>
-    <ol>
-      <li><p class="when">Jan 2023 to Jan 2025</p><p>Volunteered in New Zealand, leading 25+ people through 10+ service projects</p></li>
-      <li><p class="when">April 2025</p><p>Joined The Home Depot, where I’ve corrected thousands of inventory errors</p></li>
-      <li><p class="when">May 2025</p><p>Started Information Systems at BYU with a product management emphasis</p></li>
-      <li><p class="when">October 2026</p><p>Earned Professional Scrum Master I from Scrum.org</p></li>
-      <li><p class="when">December 2028</p><p>Graduate from BYU</p></li>
+    <ol class="stops">
+      <li>
+        <h3 class="stop"><button type="button" aria-expanded="true" aria-controls="story-0"><span class="when">Jan 2023 to Jan 2025</span> <span class="name">New Zealand</span></button></h3>
+        <p class="story" id="story-0">I was a volunteer representative for The Church of Jesus Christ of Latter-day Saints in Hamilton. I led 25+ volunteers through 10+ service projects, handling schedules, partner organizations, and logistics from planning to the finish. I also ran dozens of conferences for 200+ people, managing the speakers and the event details.</p>
+      </li>
+      <li>
+        <h3 class="stop"><button type="button" aria-expanded="false" aria-controls="story-1"><span class="when">April 2025</span> <span class="name">The Home Depot</span></button></h3>
+        <p class="story" id="story-1">I help customers work out what they need and answer questions on the spot. Behind the scenes, I’ve corrected thousands of inventory errors across hundreds of products by tracking down what went wrong and fixing the records.</p>
+      </li>
+      <li>
+        <h3 class="stop"><button type="button" aria-expanded="false" aria-controls="story-2"><span class="when">May 2025</span> <span class="name">Information Systems at BYU</span></button></h3>
+        <p class="story" id="story-2">I’m in the Marriott School of Business with a product management emphasis. My classes include project management and system design, enterprise application development, and business programming. The projects on this page came out of that work.</p>
+      </li>
+      <li>
+        <h3 class="stop"><button type="button" aria-expanded="false" aria-controls="story-3"><span class="when">October 2026</span> <span class="name">Professional Scrum Master I</span></button></h3>
+        <p class="story" id="story-3">I earned this certification from Scrum.org. It covers how Scrum teams plan, build, and review work in short cycles.</p>
+      </li>
+      <li>
+        <h3 class="stop"><button type="button" aria-expanded="false" aria-controls="story-4"><span class="when">December 2028</span> <span class="name">Graduation</span></button></h3>
+        <p class="story" id="story-4">I’ll graduate from BYU with a bachelor’s in Information Systems. Before then, I’m looking for a product or project management internship in Utah.</p>
+      </li>
     </ol>
   </section>
 
@@ -230,9 +335,83 @@
   <p>Have an internship in Utah? Let’s talk.</p>
   <ul class="contact">
     <li><a class="button" href="mailto:CarterTBarlow@gmail.com">Email Carter</a></li>
+    <li class="js"><button type="button" class="copy" data-copy>Copy email</button></li>
     <li><a href="https://www.linkedin.com/in/carterbarlow32">LinkedIn</a></li>
     <li><a href="https://github.com/CBarlow32">GitHub</a></li>
   </ul>
 </footer>
+<p class="sr" role="status" id="status"></p>
+<script>
+// Copy email
+document.querySelectorAll("[data-copy]").forEach((btn) => {
+  let timer;
+  btn.addEventListener("click", async () => {
+    const email = "CarterTBarlow@gmail.com";
+    let ok = true;
+    try { await navigator.clipboard.writeText(email); } catch { ok = false; }
+    btn.textContent = ok ? "Copied" : email;
+    document.getElementById("status").textContent = ok ? "Email address copied" : "Couldn't copy. The address is " + email;
+    clearTimeout(timer);
+    if (ok) timer = setTimeout(() => { btn.textContent = "Copy email"; document.getElementById("status").textContent = ""; }, 2000);
+  });
+});
+
+// Timeline: one story open at a time
+const stops = [...document.querySelectorAll(".stop button")];
+function openStop(active) {
+  stops.forEach((b) => {
+    b.setAttribute("aria-expanded", String(b === active));
+    document.getElementById(b.getAttribute("aria-controls")).classList.toggle("open", b === active);
+  });
+}
+stops.forEach((b) => b.addEventListener("click", () => openStop(b)));
+openStop(stops[0]);
+
+// Dwellr demo: simple rules standing in for the AI read
+const MATES = {
+  Ben: { clean: 4, sleep: "Early bird", guests: "Often", friend: "Be friends", about: "Early bird, tidy (4 of 5), often has guests, wants to be friends" },
+  Theo: { clean: 3, sleep: "Night owl", guests: "Rarely", friend: "Live independently", about: "Night owl, fairly tidy (3 of 5), rarely has guests, prefers to live independently" },
+};
+const GUESTS = ["Rarely", "Sometimes", "Often"];
+const form = document.getElementById("demo-form");
+function compare(you, name) {
+  const m = MATES[name], why = [], talk = [];
+  let friction = 0;
+  const gap = Math.abs(you.clean - m.clean);
+  if (gap <= 1) why.push("You keep shared spaces about equally clean, so chores should be easy to split.");
+  else { friction += gap; talk.push(["You have different standards for shared spaces.", "How often should we clean the kitchen, and who does what?"]); }
+  if (you.sleep === m.sleep) why.push(you.sleep === "Early bird" ? "You’re both early birds, so mornings and quiet hours line up." : "You’re both night owls, so late evenings won’t bother anyone.");
+  else if (you.sleep === "Varies") why.push("Your schedule is flexible, which makes quiet hours easier to agree on.");
+  else { friction += 2; talk.push(["One of you is winding down while the other is just getting going.", "What time do you need it quiet on a weeknight?"]); }
+  const g = Math.abs(GUESTS.indexOf(you.guests) - GUESTS.indexOf(m.guests));
+  if (g === 0) why.push("You have guests over about as often as each other.");
+  else if (g === 1) { friction += 1; talk.push(["You’re a little apart on how often friends come over.", "How much notice do you like before people come over?"]); }
+  else { friction += 2; talk.push(["You have different expectations about guests.", "What’s a good limit for having people over during the week?"]); }
+  if (you.friend === m.friend) why.push(you.friend === "Be friends" ? "You both want a roommate who’s also a friend." : "You both like having your own space and routine.");
+  else { friction += 1; talk.push(["One of you is hoping for a friend, the other for a quiet co-tenant.", "What does a normal weeknight at home look like for you?"]); }
+  if (!why.length) why.push("Your differences are clear up front, so you can settle them before signing a lease.");
+  const tier = friction <= 1 ? "Strong match" : friction <= 3 ? "Good match" : "Worth a conversation";
+  return { tier, why, talk: talk.slice(0, 2).map((x) => x[0]), starter: talk.length ? talk[0][1] : "What made your best roommate so far a good one?" };
+}
+function list(id, items) {
+  document.getElementById(id).replaceChildren(...items.map((text) => Object.assign(document.createElement("li"), { textContent: text })));
+}
+function showRead() {
+  const f = Object.fromEntries(new FormData(form));
+  const r = compare({ ...f, clean: Number(f.clean) }, f.mate);
+  document.getElementById("read-name").textContent = "You and " + f.mate;
+  document.getElementById("read-mate").textContent = f.mate + ": " + MATES[f.mate].about;
+  const tier = document.getElementById("read-tier");
+  if (tier.textContent !== r.tier) tier.textContent = r.tier;
+  tier.dataset.tier = r.tier;
+  list("read-why", r.why.slice(0, 3));
+  list("read-talk", r.talk);
+  document.getElementById("read-talk-box").hidden = !r.talk.length;
+  document.getElementById("read-starter").textContent = r.starter;
+}
+form.addEventListener("change", showRead);
+form.addEventListener("submit", (e) => e.preventDefault());
+showRead();
+</script>
 </body>
 </html>
