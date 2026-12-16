@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carter Barlow, Information Systems student at BYU</title>
+<meta name="description" content="Carter Barlow is an Information Systems student at BYU and Professional Scrum Master I, looking for a product or project management internship in Utah. Graduating April 2028.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap">
+<style>
+  :root {
+    --marigold: #f7b733;
+    --ink: #1c1f4c;
+    --text: #33365c;
+    --link: #2a39b8;
+    --rule: #d5d8ea;
+    --gutter: clamp(1.25rem, 5vw, 4rem);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: #fff;
+    color: var(--text);
+    font-family: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+    font-size: 1.125rem;
+    line-height: 1.55;
+  }
+  h1, h2, h3, p, dl, dd, ul { margin: 0; }
+  h1, h2, h3 { color: var(--ink); line-height: 1.1; text-wrap: balance; }
+  a { color: var(--link); text-underline-offset: 0.2em; }
+  a:hover { text-decoration-thickness: 3px; }
+  a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  .wrap { max-width: 68rem; margin: 0 auto; padding: 0 var(--gutter); }
+
+  .skip { position: absolute; left: -999px; top: 0; padding: 0.75rem 1rem; background: var(--ink); color: #fff; }
+  .skip:focus { left: 0; z-index: 1; }
+
+  /* Top of page: name, role, graduation date, contact */
+  .hero { background: var(--marigold); color: var(--ink); padding: clamp(2rem, 7vw, 5rem) 0 clamp(2rem, 5vw, 3.5rem); }
+  .hero h1 { font-size: clamp(2.9rem, 13vw, 9rem); font-weight: 800; line-height: 0.88; letter-spacing: -0.015em; margin-left: -0.04em; }
+  .hero .role { margin-top: clamp(1.25rem, 3vw, 2.25rem); max-width: 34ch; font-size: clamp(1.25rem, 2.6vw, 1.75rem); font-weight: 600; line-height: 1.3; }
+  .hero .grad { margin-top: 0.6rem; }
+  .contact { list-style: none; padding: 0; margin-top: 1.5rem; display: flex; flex-wrap: wrap; gap: 0.4rem 1.75rem; font-weight: 600; }
+  .contact a { color: var(--ink); display: inline-block; padding: 0.3rem 0; }
+
+  section { padding: clamp(2.5rem, 6vw, 4.5rem) 0 0; }
+  section:last-of-type { padding-bottom: clamp(2.5rem, 6vw, 4.5rem); }
+  h2 { font-size: clamp(1.9rem, 4vw, 2.6rem); font-weight: 800; letter-spacing: -0.02em; }
+
+  .project { display: grid; gap: 1rem 3rem; padding: 2rem 0; border-bottom: 1px solid var(--rule); }
+  .project h3 { font-size: 1.5rem; font-weight: 600; }
+  .project .links { list-style: none; padding: 0; margin-top: 0.6rem; display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
+  .project .links a { display: inline-block; padding: 0.2rem 0; }
+  .project .what { max-width: 62ch; color: var(--ink); }
+  .project dl { margin-top: 1rem; display: grid; gap: 0.6rem; max-width: 62ch; }
+  .project dt { font-weight: 600; color: var(--ink); }
+  .about p { max-width: 64ch; margin-top: 1rem; }
+
+  footer { border-top: 1px solid var(--rule); padding: 1.5rem 0 2.5rem; }
+
+  @media (min-width: 48rem) {
+    .project { grid-template-columns: 17rem 1fr; }
+    .project dl > div { display: grid; grid-template-columns: 6rem 1fr; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Carter Barlow</h1>
+    <p class="role">Information Systems student looking for a product or project management internship</p>
+    <p class="grad">Brigham Young University, graduating April 2028</p>
+    <ul class="contact">
+      <li><a href="mailto:CarterTBarlow@gmail.com">CarterTBarlow@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/carterbarlow32">LinkedIn</a></li>
+      <li><a href="https://github.com/CBarlow32">GitHub</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <section aria-labelledby="projects">
+    <div class="wrap">
+      <h2 id="projects">Projects</h2>
+
+      <article class="project">
+        <div>
+          <h3>Solomon Rise &amp; Care</h3>
+          <ul class="links">
+            <li><a href="https://solomonrise.2-08.is404.net">Visit the Solomon Rise site</a></li>
+            <li><a href="https://github.com/CBarlow32/SRCA">Solomon Rise code</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="what">A website, staff admin area, and offline field app for an organization working in the Solomon Islands. Built with a team.</p>
+          <dl>
+            <div><dt>My part</dt><dd>I built the public website, including the accountability page, a downloadable annual impact report, and a currency converter for donors.</dd></div>
+            <div><dt>Outcome</dt><dd>The site is live, and its public results are calculated from approved field reports instead of typed in by hand.</dd></div>
+            <div><dt>Built with</dt><dd>Node.js, Express, EJS, PostgreSQL, AWS</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="project">
+        <div>
+          <h3>Dwellr</h3>
+          <ul class="links">
+            <li><a href="https://ehess29.github.io/Dwellr/">Try Dwellr</a></li>
+            <li><a href="https://github.com/ehess29/Dwellr">Dwellr code</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="what">Roommate matching for BYU students. Students compare living habits, match when both say yes, and then message each other. Built with a team.</p>
+          <dl>
+            <div><dt>My part</dt><dd>I added the AI compatibility read that two students see when they match, plus account pausing, password reset, and the admin records page.</dd></div>
+            <div><dt>Outcome</dt><dd>I shipped seven features to the live site in under three weeks.</dd></div>
+            <div><dt>Built with</dt><dd>HTML, CSS, JavaScript, Supabase, Claude API</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="project">
+        <div>
+          <h3>Country Catalog</h3>
+          <ul class="links">
+            <li><a href="https://github.com/CBarlow32/Country-Catalog">Country Catalog code</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="what">A web app for tracking countries: log in, add, edit, or delete entries, and open a map of any country on the list.</p>
+          <dl>
+            <div><dt>My part</dt><dd>Solo project, from the database to the pages.</dd></div>
+            <div><dt>Outcome</dt><dd>A complete app with login and form validation, deployed to AWS with a hosted database.</dd></div>
+            <div><dt>Built with</dt><dd>Node.js, Express, EJS, PostgreSQL, AWS</dd></div>
+          </dl>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="about" aria-labelledby="about">
+    <div class="wrap">
+      <h2 id="about">About</h2>
+      <p>I like organizing people and projects from plan to delivery. I study Information Systems at BYU’s Marriott School of Business with a product management emphasis, and I’m a certified Professional Scrum Master I.</p>
+      <p>Before BYU I spent two years volunteering in New Zealand, where I led more than 25 volunteers through more than 10 service projects. I work with Python, SQL, Excel, Tableau, and Git. Outside of class I ski, camp, and play basketball.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Want to talk about an internship? <a href="mailto:CarterTBarlow@gmail.com">Email me</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
