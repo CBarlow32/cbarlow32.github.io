@@ -65,7 +65,7 @@
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .project { overflow: hidden; padding: clamp(3rem, 7vw, 7rem) var(--gutter); display: grid; gap: 2.5rem clamp(2.5rem, 5vw, 5rem); align-items: center; scroll-margin-top: 0; }
   .solomon, .country { background: var(--slate); }
-  .dwellr { background: var(--deep-blue); }
+  .blue { background: var(--deep-blue); }
   .project h3 { font-size: clamp(2rem, 4vw, 3.4rem); font-stretch: 125%; font-weight: 850; letter-spacing: -0.025em; line-height: 1; text-wrap: balance; }
   .project .what { margin-top: 1.1rem; font-size: clamp(1.15rem, 1.5vw, 1.35rem); line-height: 1.45; max-width: 46ch; }
   .project dl { margin-top: 1.5rem; display: grid; gap: .9rem; max-width: 54ch; }
@@ -154,9 +154,12 @@
   @media (min-width: 56rem) {
     .project { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
     .project .shot { margin-right: calc(var(--gutter) * -1 - 3vw); }
-    .project.dwellr { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
-    .dwellr .shot { order: -1; margin-right: 0; margin-left: calc(var(--gutter) * -1 - 3vw); }
-    .dwellr .shot figcaption { padding-left: calc(var(--gutter) + 3vw); }
+    .project.blue { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+    .blue .shot { order: -1; margin-right: 0; margin-left: calc(var(--gutter) * -1 - 3vw); }
+    #book-market .shot { margin-right: 0; }
+    #career-launchpad .shot { margin-left: calc(var(--gutter) * -1); }
+    #career-launchpad .shot img { border-radius: 0 12px 12px 0; }
+    .blue .shot figcaption { padding-left: calc(var(--gutter) + 3vw); }
     .enhanced .stops { grid-template-columns: repeat(5, 1fr); grid-template-rows: auto auto; }
     .enhanced .stops li { display: contents; }
     .enhanced .stop { position: relative; grid-row: 1; border-top: 4px solid #4a6c96; padding: 1.6rem 1.5rem 0 0; }
@@ -219,7 +222,7 @@
       <figure class="shot"><img src="images/solomon-rise.webp" width="1373" height="858" loading="lazy" alt="Solomon Rise &amp; Care home page with the headline “School fees, clean water, and a first real job” over a photo of a lagoon"></figure>
     </article>
 
-    <article class="project dwellr" id="dwellr">
+    <article class="project blue" id="dwellr">
       <div>
         <h3>Dwellr</h3>
         <p class="what">Roommate matching for BYU students. Students compare living habits, match when both say yes, and then message each other. Built with a team.</p>
@@ -299,6 +302,39 @@
         </ul>
       </div>
       <figure class="shot"><img src="images/country-catalog.webp" width="1600" height="1000" loading="lazy" alt="Country Catalog sign-in page with an illustrated globe and travel pins"></figure>
+    </article>
+
+    <article class="project blue" id="career-launchpad">
+      <div>
+        <h3>IS Career Launchpad</h3>
+        <p class="what">A website that helps Information Systems students explore career paths and get ready for interviews. Built with a team.</p>
+        <dl>
+          <div><dt>My part</dt><dd>I worked with my team on the code and helped put the site together. Students can take the quiz, read up on the careers that fit, and then practice interview questions for them.</dd></div>
+          <div><dt>Outcome</dt><dd>A working site with a 10-question career quiz, guides to four career paths, and interview practice with sample answers.</dd></div>
+          <div><dt>Built with</dt><dd>HTML, CSS, JavaScript</dd></div>
+        </dl>
+        <ul class="links">
+          <li><a class="button" href="https://cbarlow32.github.io/Team2-8-website/">Try Career Launchpad</a></li>
+          <li><a href="https://github.com/CBarlow32/Team2-8-website">Career Launchpad code</a></li>
+        </ul>
+      </div>
+      <figure class="shot"><img src="images/career-launchpad.webp" width="1600" height="1000" loading="lazy" alt="IS Career Launchpad home page asking “Where can an Information Systems degree take you?” beside four career areas"></figure>
+    </article>
+
+    <article class="project country" id="book-market">
+      <div>
+        <h3>Book Market</h3>
+        <p class="what">A Python program that collects 1,000 books from a practice online store and checks whether higher-rated books cost more.</p>
+        <dl>
+          <div><dt>My part</dt><dd>Solo class project covering the whole process: web scraper, database, analysis, and chart.</dd></div>
+          <div><dt>Outcome</dt><dd>Rating made little difference. Average prices stayed within about £1.50 of each other, from £34.56 to £36.09.</dd></div>
+          <div><dt>Built with</dt><dd>Python, Beautiful Soup, SQLite, pandas, Matplotlib</dd></div>
+        </dl>
+        <ul class="links">
+          <li><a class="button" href="https://github.com/CBarlow32/book-market">Book Market code</a></li>
+        </ul>
+      </div>
+      <figure class="shot"><img src="images/book-market.webp" width="1600" height="1000" loading="lazy" alt="Bar chart of average book price by star rating. All five averages are close, from £34.56 for 1 star to £36.09 for 4 stars."></figure>
     </article>
   </section>
 
